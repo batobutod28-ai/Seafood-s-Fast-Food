@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="login.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"> 
+    <title>Login your account</title>
+</head>
+<body>
+    <form action="website2.html" method="post" id="loginForm">
+            <div class="parent"><h1>Welcome user</h1></div>
+        <div class="mb-3">
+            <label for="username" class="form-label">Username:</label>
+              <input type="text" id="username" name="username" class="form-control" required>
+        </div>
+        <div class="mb-3">
+            <label for="password" class="form-label">Password:</label>
+             <input type="password" id="password" name="password" class="form-control" required>
+        </div>
+            <div class="form-check mb-3">
+                <input type="checkbox" id="rememberMe" name="rememberMe" class="form-check-input">
+                <label for="rememberMe" class="form-check-label">Remember me</label>
+            </div>
+        <div class="d-flex justify-content-between mb-3" style="margin-top: 10px;">
+            <a href="#" style="margin-right: 15px; text-decoration: none;">Forgot password?</a>
+            <a href="#" style="text-decoration: none;">Create account</a>
+         </div>
+        <button type="submit" class="btn btn-success w-100">Login</button>
+    </form>
+  <script>
+  document.getElementById('loginForm').addEventListener('submit', function(event) {
+    if (!confirm('Are you sure you want to proceed?')) {
+      event.preventDefault();
+    }
+  });
+</script>
+</body>
+</html>
